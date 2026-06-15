@@ -1,35 +1,102 @@
-# Lung Cancer DEG Analysis
+# Identification of Key Genes Associated with Lung Cancer Progression
 
 ## Overview
-Differential gene expression analysis to identify key 
-oncogenes in lung cancer progression using public GEO dataset.
 
-Internship project — IIT Bombay, under Prof. Rohit Shrivastava
+Bioinformatics-based transcriptomic analysis to identify key genes associated with lung cancer progression using RNA-Seq data from The Cancer Genome Atlas (TCGA).
+
+This study focused on identifying differentially expressed genes (DEGs), exploring their biological significance through Gene Ontology (GO) and KEGG pathway enrichment analyses, and evaluating their potential as biomarkers for lung cancer progression.
+
+Academic Thesis Project - MGM University
 
 ## Dataset
-- Source: GEO Database (NCBI)
-- Condition: Lung Cancer Tumor vs Normal tissue
-- Type: RNA-seq gene expression data
+
+- Source: TCGA (The Cancer Genome Atlas)
+- Cancer Types: LUAD & LUSC
+- Type: RNA-Seq Gene Expression Data
+- Samples: 20 Tumor + 20 Normal Samples
+
+## Objectives
+
+- Data Collection and Preprocessing
+- Differential Gene Expression Analysis
+- Functional Enrichment Analysis
+- Prognostic Interpretation of Key Genes
 
 ## Methods
-- Differential Expression: DESeq2
-- Cutoff: padj < 0.05 | log2FC > 1
-- Pathway Enrichment: GO + KEGG
-- Visualization: ggplot2, pheatmap
+
+- RNA-Seq Data Processing
+- Log2 Transformation
+- Differential Gene Expression Analysis
+- Gene Annotation
+- GO Enrichment Analysis
+- KEGG Pathway Analysis
+- Data Visualization
 
 ## Key Results
-- Identified significant upregulated and downregulated genes
-- Volcano plot showing DEG distribution
-- Heatmap of top differentially expressed genes
-- GO biological process enrichment
-- KEGG cancer pathway enrichment
 
-## Tools & Languages
-Python | R | DESeq2 | ggplot2 | pheatmap | clusterProfiler
+### Top Upregulated Genes
+
+- PHF19
+- GNG11
+- SLC2A1
+- CENPF
+- KIF11
+
+### Top Downregulated Genes
+
+- RPS6KA5
+- FOSB
+- CXCL2
+- DUSP1
+- EGR1
+
+## Functional Insights
+
+### Gene Ontology (GO)
+
+Enriched biological processes included:
+
+- Regulation of Intracellular Signal Transduction
+- Cell Population Proliferation
+- DNA Damage Response
+- Positive Regulation of Gene Expression
+- Protein Modification Processes
+
+### KEGG Pathways
+
+Significantly enriched pathways included:
+
+- Cell Cycle
+- p53 Signaling Pathway
+- PI3K-Akt Signaling Pathway
+- Metabolic Reprogramming Pathways
+
+## Visualizations
+
+- Volcano Plot
+- Differential Expression Comparison
+- Heatmap of DEGs
+- GO Enrichment Analysis
+- KEGG Pathway Enrichment Analysis
+
+## Key Findings
+
+- Identified critical genes associated with lung cancer progression.
+- Upregulated genes were linked to proliferation, metabolism, and mitotic progression.
+- Downregulated genes were associated with stress response and transcriptional regulation.
+- Functional enrichment analyses highlighted pathways involved in tumor growth and survival.
+- Identified candidate biomarkers and potential therapeutic targets for lung cancer.
+
+## Tools & Technologies
+
+R | RStudio | ggplot2 | Heatmap | Enrichr | KEGG | Gene Ontology | TCGA
 
 ## Outputs
-See /plots folder for all visualizations
+
+See the plots folder for visualizations and enrichment analysis results.
 
 ## Contact
+
 Kishor Deshmukh
-kishordeshmukh4447@gmail.com
+Bioinformatics Analyst | Genomics Data Analysis
+Email: kishordeshmukh4447@gmail.com
